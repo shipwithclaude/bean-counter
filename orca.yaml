@@ -1,0 +1,9 @@
+# Orca project defaults: https://orca.dev/docs/model/orca-yaml
+scripts:
+  setup: |
+    echo "Setting up $ORCA_WORKSPACE_NAME"
+    npm test || true
+defaultTabs:
+  - title: Agent
+  - title: Dev server
+    command: npm run dev

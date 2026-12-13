@@ -1,0 +1,11 @@
+{
+  "name": "bean-counter",
+  "version": "1.0.0",
+  "description": "Split the café bill without the napkin math.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bean Counter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>☕ Bean Counter</h1>
+      <p class="sub">Split the café bill without the napkin math.</p>
+    </header>
+
+    <ul id="menu" class="menu"></ul>
+
+    <section class="controls">
+      <label>Tip
+        <select id="tip">
+          <option value="0">0%</option>
+          <option value="10">10%</option>
+          <option value="15" selected>15%</option>
+          <option value="20">20%</option>
+        </select>
+      </label>
+      <label>People
+        <input id="people" type="number" value="2" min="0">
+      </label>
+    </section>
+
+    <dl class="totals">
+      <dt>Subtotal</dt><dd id="subtotal">$0.00</dd>
+      <dt>Tax (8%)</dt><dd id="tax">$0.00</dd>
+      <dt>Tip</dt><dd id="tipAmount">$0.00</dd>
+      <dt class="grand">Total</dt><dd id="total" class="grand">$0.00</dd>
+      <dt>Each person pays</dt><dd id="each">$0.00</dd>
+    </dl>
+
+    <button id="order" class="order-btn">Place order</button>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
